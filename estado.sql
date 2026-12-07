@@ -683,7 +683,7 @@ CREATE TABLE estado (
             clave TEXT PRIMARY KEY,
             valor TEXT
         );
-INSERT INTO "estado" VALUES('telegram_offset','178709581');
+INSERT INTO "estado" VALUES('telegram_offset','178709583');
 INSERT INTO "estado" VALUES('hubo_errores','0');
 INSERT INTO "estado" VALUES('ultimo_latido','2026-12-07T03:12:17+00:00');
 INSERT INTO "estado" VALUES('ultimo_aviso_error','');
@@ -698,9 +698,6 @@ CREATE TABLE eventos (
             idioma      TEXT,
             product_url TEXT
         );
-INSERT INTO "eventos" VALUES(86,'2026-09-08T07:17:16+00:00','repuesto','ManaVortex','One Piece','One Piece TCG – Special Goods Set -Ace/Sabo/Luffy','46,99 €',NULL,'https://manavortex.es/product/one-piece-tcg-special-goods-set-ace-sabo-luffy/');
-INSERT INTO "eventos" VALUES(87,'2026-09-08T07:17:16+00:00','repuesto','ManaVortex','One Piece','ST07 Big Mom Pirates Starter Deck – One Piece Card Game','29,90 €',NULL,'https://manavortex.es/product/st07-big-mom-pirates-starter-deck-one-piece-card-game/');
-INSERT INTO "eventos" VALUES(88,'2026-09-08T07:17:16+00:00','repuesto','ManaVortex','One Piece','ST03 The Seven Warlords of the Sea Starter Deck – One Piece Card Game','29,90 €',NULL,'https://manavortex.es/product/st03-the-seven-warlords-of-the-sea-starter-deck-one-piece-card-game/');
 INSERT INTO "eventos" VALUES(89,'2026-09-08T11:43:45+00:00','agotado','ManaVortex','One Piece','Agotado','39,90 €',NULL,'https://manavortex.es/product/one-piece-tcg-devil-fruits-collection-volume-3-df-03/');
 INSERT INTO "eventos" VALUES(90,'2026-09-09T16:17:40+00:00','agotado','ManaVortex','One Piece','Agotado','54,90 €',NULL,'https://manavortex.es/product/st21-gear-5-ultra-deck-one-piece-card-game/');
 INSERT INTO "eventos" VALUES(91,'2026-09-09T19:40:18+00:00','agotado','Flash Store','One Piece','Luffy P-159 Regular Version Shonen Jump','19,90 €','Japonés','https://flashstore.es/producto/luffy-p-159-regular-version-shonen-jump/');
